@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&family=Playfair+Display:wght@500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-quran-black: #0a0a0a;
+  --color-quran-emerald: #059669; /* emerald-600 */
+  --color-quran-gold: #f59e0b; /* amber-500 */
+  --color-quran-white: #f8fafc; /* slate-50 */
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-arabic: 'Amiri', serif;
+  --font-display: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-quran-white text-quran-black dark:bg-quran-black dark:text-quran-white transition-colors duration-300;
+  }
+}
